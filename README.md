@@ -46,6 +46,6 @@ Projects are published here as they are completed — schematics, board files an
 
 <div align="center">
 
-📍 Da Nang, Vietnam · 🤝 Open to collaboration
+📍 Taiwan · 🤝 Open to collaboration
 
 </div>
